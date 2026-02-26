@@ -26,7 +26,7 @@ public class Lab1_Inheritance {
 
 
     //File project = new File("src/main/resources/junit-tests-master/src/main/java");
-    File project = new File("src/main/resources/jhotdraw/JHotDraw7/src/main/java");
+    File project = new File("src/main/resources/jhotdraw/jhotdraw7/src/main/java");
     //File project = new File("src/main/resources/source-code/AStar");
     //File project = new File("src/main/resources/custom");
 System.out.println("start....");
